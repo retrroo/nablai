@@ -158,7 +158,7 @@ export const AirFlowPage: React.FC = () => {
   const roadmapSteps = [
     {
       step: '01',
-      timeframe: 'Nov 2026 · Current Stage',
+      timeframe: 'Jan 2027 · Current Stage',
       status: 'IN PROGRESS',
       active: true,
       title: 'Early Development & Testing',
@@ -167,7 +167,7 @@ export const AirFlowPage: React.FC = () => {
     },
     {
       step: '02',
-      timeframe: 'Mid December 2026',
+      timeframe: 'Mid January 2027',
       status: 'NEXT UPDATE',
       active: false,
       title: 'Page Content Update',
@@ -234,7 +234,7 @@ export const AirFlowPage: React.FC = () => {
               </span>
               <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-zinc-100 border border-zinc-200 text-zinc-700">
                 <Calendar className="w-3 h-3 text-zinc-500" />
-                <span>Next page update: Mid December 2026</span>
+                <span>Next page update: Mid January 2027</span>
               </span>
               <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-zinc-900 text-white border border-zinc-900">
                 <span>Est. completion: Q1 2027</span>
@@ -278,7 +278,7 @@ export const AirFlowPage: React.FC = () => {
               </h2>
             </div>
             <p className="text-xs font-mono text-zinc-500">
-              Now: Early Development &rarr; Next Update: Mid Dec &rarr; Target: Q1 2027
+              Now: Early Development &rarr; Next Update: Mid Jan &rarr; Target: Q1 2027
             </p>
           </div>
 
